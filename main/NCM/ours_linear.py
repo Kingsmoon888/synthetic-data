@@ -1,5 +1,5 @@
 """
-Try our updated model, which eliminates the potential instability during inversion seen in the previous version, resulting in enhanced stability.
+Try our updated model, which eliminates the potential instability during inversion seen in the previous version, resulting in enhanced performance.
 
 Example::
 
